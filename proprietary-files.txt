@@ -79,22 +79,22 @@ vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib64/soundfx/libdynproc.so
 
 # Audio configs
-etc/a2dp_audio_policy_configuration.xml
-etc/a2dp_in_audio_policy_configuration.xml
-etc/audio_effects.conf
-etc/audio_policy_configuration.xml
-etc/audio_policy_configuration_bluetooth_legacy_hal.xml
-etc/audio_policy_configuration_stub.xml
-etc/audio_policy_engine_configuration.xml
-etc/audio_policy_engine_default_stream_volumes.xml
-etc/audio_policy_engine_product_strategies.xml
-etc/audio_policy_engine_stream_volumes.xml
-etc/audio_policy_volumes.xml
-etc/bluetooth_audio_policy_configuration.xml
-etc/default_volume_tables.xml
-etc/hearing_aid_audio_policy_configuration.xml
-etc/r_submix_audio_policy_configuration.xml
-etc/usb_audio_policy_configuration.xml
+system/etc/a2dp_audio_policy_configuration.xml
+system/etc/a2dp_in_audio_policy_configuration.xml
+system/etc/audio_effects.conf
+system/etc/audio_policy_configuration.xml
+system/etc/audio_policy_configuration_bluetooth_legacy_hal.xml
+system/etc/audio_policy_configuration_stub.xml
+system/etc/audio_policy_engine_configuration.xml
+system/etc/audio_policy_engine_default_stream_volumes.xml
+system/etc/audio_policy_engine_product_strategies.xml
+system/etc/audio_policy_engine_stream_volumes.xml
+system/etc/audio_policy_volumes.xml
+system/etc/bluetooth_audio_policy_configuration.xml
+system/etc/default_volume_tables.xml
+system/etc/hearing_aid_audio_policy_configuration.xml
+system/etc/r_submix_audio_policy_configuration.xml
+system/etc/usb_audio_policy_configuration.xml
 odm/etc/audio/audio_device/common/audio_device/audio_device.xml
 odm/etc/audio/audio_device/audio_device.xml
 odm/etc/audio/audio_param/CMCC/AudioParamOptions.xml
@@ -1043,8 +1043,8 @@ vendor/lib64/libbluetooth_audio_session_mediatek.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 
 # Camera
-lib/vendor.oplus.hardware.cammidasservice@1.0.so
-lib64/vendor.oplus.hardware.cammidasservice@1.0.so
+system/lib/vendor.oplus.hardware.cammidasservice@1.0.so
+system/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
 odm/lib/libCamera_gc02k0bmipimono_E2EHDR_Preview.so
 odm/lib/libCamera_gc02k0bmipimono_E2EHDR_Video.so
 odm/lib/libCamera_gc02k0bmipimono_Face_Capture.so
@@ -2778,22 +2778,22 @@ vendor/etc/init/android.hardware.configstore@1.1-service.rc
 vendor/lib64/libhwminijail.so
 
 # Display
-lib/vendor.mediatek.hardware.mms@1.0.so
-lib/vendor.mediatek.hardware.mms@1.1.so
-lib/vendor.mediatek.hardware.mms@1.2.so
-lib/vendor.mediatek.hardware.mms@1.3.so
-lib/vendor.mediatek.hardware.pq@2.0.so
-lib/vendor.mediatek.hardware.pq@2.1.so
-lib/vendor.mediatek.hardware.pq@2.2.so
-lib/vendor.mediatek.hardware.pq@2.3.so
-lib64/vendor.mediatek.hardware.mms@1.0.so
-lib64/vendor.mediatek.hardware.mms@1.1.so
-lib64/vendor.mediatek.hardware.mms@1.2.so
-lib64/vendor.mediatek.hardware.mms@1.3.so
-lib64/vendor.mediatek.hardware.pq@2.0.so
-lib64/vendor.mediatek.hardware.pq@2.1.so
-lib64/vendor.mediatek.hardware.pq@2.2.so
-lib64/vendor.mediatek.hardware.pq@2.3.so
+system/lib/vendor.mediatek.hardware.mms@1.0.so
+system/lib/vendor.mediatek.hardware.mms@1.1.so
+system/lib/vendor.mediatek.hardware.mms@1.2.so
+system/lib/vendor.mediatek.hardware.mms@1.3.so
+system/lib/vendor.mediatek.hardware.pq@2.0.so
+system/lib/vendor.mediatek.hardware.pq@2.1.so
+system/lib/vendor.mediatek.hardware.pq@2.2.so
+system/lib/vendor.mediatek.hardware.pq@2.3.so
+system/lib64/vendor.mediatek.hardware.mms@1.0.so
+system/lib64/vendor.mediatek.hardware.mms@1.1.so
+system/lib64/vendor.mediatek.hardware.mms@1.2.so
+system/lib64/vendor.mediatek.hardware.mms@1.3.so
+system/lib64/vendor.mediatek.hardware.pq@2.0.so
+system/lib64/vendor.mediatek.hardware.pq@2.1.so
+system/lib64/vendor.mediatek.hardware.pq@2.2.so
+system/lib64/vendor.mediatek.hardware.pq@2.3.so
 system_ext/lib/vendor.oplus.hardware.displaypanelfeature@1.0.so
 system_ext/lib64/vendor.oplus.hardware.displaypanelfeature@1.0.so
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
@@ -3017,29 +3017,27 @@ vendor/lib/hw/local_time.default.so
 vendor/lib64/hw/local_time.default.so
 
 # Media
-etc/seccomp_policy/mediacodec.policy
-lib/libmedia_codeclist.so
-lib/libstagefright_bufferpool@2.0.1.so
-lib/libstagefright_codecbase.so
-lib/libstagefright_framecapture_utils.so
-lib/libstagefright_wfd_mtk.so
-lib/libstagefright_wfd_oplus.so
-lib64/libmedia_codeclist.so
-lib64/libstagefright_bufferpool@2.0.1.so
-lib64/libstagefright_codecbase.so
-lib64/libstagefright_framecapture_utils.so
-lib64/libstagefright_wfd_mtk.so
-lib64/libstagefright_wfd_oplus.so
+system/etc/seccomp_policy/mediacodec.policy
+system/lib/libmedia_codeclist.so
+system/lib/libstagefright_bufferpool@2.0.1.so
+system/lib/libstagefright_codecbase.so
+system/lib/libstagefright_framecapture_utils.so
+system/lib/libstagefright_wfd_mtk.so
+system/lib/libstagefright_wfd_oplus.so
+system/lib64/libmedia_codeclist.so
+system/lib64/libstagefright_bufferpool@2.0.1.so
+system/lib64/libstagefright_codecbase.so
+system/lib64/libstagefright_framecapture_utils.so
+system/lib64/libstagefright_wfd_mtk.so
+system/lib64/libstagefright_wfd_oplus.so
 system_ext/lib/libAtlasListParser.so
 system_ext/lib/libatlasutilshelper.so
-system_ext/lib/libiatlasservice.so
 system_ext/lib/libiatlasservice.so
 system_ext/lib/libstagefright_hdcp.so
 system_ext/lib/vendor.mediatek.hardware.gpu@1.0.so
 system_ext/lib/vendor.oplus.hardware.hdcp@1.0.so
 system_ext/lib64/libAtlasListParser.so
 system_ext/lib64/libatlasutilshelper.so
-system_ext/lib64/libiatlasservice.so
 system_ext/lib64/libiatlasservice.so
 system_ext/lib64/libstagefright_hdcp.so
 system_ext/lib64/vendor.mediatek.hardware.gpu@1.0.so
@@ -3313,7 +3311,7 @@ vendor/lib64/vendor.mediatek.hardware.wifi.supplicant@2.2.so
 vendor/lib64/vendor.oplus.hardware.wifi.supplicant@2.0.so
 
 # Wi-Fi configs
-etc/wifi/xwificonfig_exands.bin
+system/etc/wifi/xwificonfig_exands.bin
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
@@ -4414,10 +4412,6 @@ vendor/lib64/vendor.mediatek.hardware.mdmonitor@1.0.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 vendor/lib64/vendor.mediatek.hardware.pplagent@1.0.so
 vendor/lib64/vendor.mediatek.hardware.vpu@1.0.so
-vendor/odm/etc/vintf/manifest_dsds.xml
-vendor/odm/etc/vintf/manifest_qsqs.xml
-vendor/odm/etc/vintf/manifest_ss.xml
-vendor/odm/etc/vintf/manifest_tsts.xml
 vendor/res/images/lcd_test_00.png
 vendor/res/images/lcd_test_01.png
 vendor/res/images/lcd_test_02.png
