@@ -25,6 +25,8 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+PRODUCT_BUILD_SUPER_PARTITION := false
+PRODUCT_TARGET_VNDK_VERSION := 30
 
 # Product characteristics
 PRODUCT_CHARACTERISTICS := default
@@ -35,7 +37,6 @@ PRODUCT_PACKAGES += \
     swap_enable.sh \
 
 PRODUCT_PACKAGES += \
-    fstab.enableswap \
     factory_init.connectivity.rc \
     factory_init.project.rc \
     factory_init.rc \
@@ -58,7 +59,8 @@ PRODUCT_PACKAGES += \
     init_AKM4.0.rc \
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.enableswap:$(TARGET_COPY_OUT_RAMDISK)/fstab.enableswap
+    $(LOCAL_PATH)/rootdir/etc/fstab.mt6873:$(TARGET_COPY_OUT_RAMDISK)/first_stage_ramdisk/fstab.mt6873 \
+    $(LOCAL_PATH)/rootdir/etc/fstab.mt6873:$(TARGET_COPY_OUT_RAMDISK)/fstab.mt6873
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
